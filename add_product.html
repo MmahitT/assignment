@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Add Product</title>
+    <style>
+        fieldset {
+            width: 350px;
+            padding: 15px;
+        }
+        input[type=text] {
+            width: 95%;
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+
+<form method="POST" action="add_product.php">
+    <fieldset>
+        <legend><b>ADD PRODUCT</b></legend>
+
+        Name<br>
+        <input type="text" name="name" required><br>
+
+        Buying Price<br>
+        <input type="text" name="buying_price" required><br>
+
+        Selling Price<br>
+        <input type="text" name="selling_price" required><br>
+
+        <hr>
+
+        <input type="checkbox" name="display" value="1"> Display
+
+        <hr>
+
+        <input type="submit" value="SAVE">
+    </fieldset>
+</form>
+
+</body>
+</html>
